@@ -29,3 +29,15 @@ toc_max_heading_level: 5
 ### L05 — Sock Puppet Operational Tradecraft
 
 [L05 — Sock Puppet Operational Tradecraft](L05.md)
+
+### L07 — Reverse Image & Synthetic Media Detection
+
+[L07 — Reverse Image & Synthetic Media Detection](L07.md)
+
+### L08 — Travel Pattern Reconstruction
+
+[L08 — Travel Pattern Reconstruction](L08.md)
+
+### L09 — Corporate Intel & Supply Chain
+
+[L09 — Corporate Intel & Supply Chain](L09.md)

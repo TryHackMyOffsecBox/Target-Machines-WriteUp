@@ -1,0 +1,223 @@
+systemd,1,1 noibrs
+  ├─AliYunDun,2356,2356
+  │   ├─{AliYunDun},2357,2356
+  │   ├─{AliYunDun},2358,2356
+  │   ├─{AliYunDun},2359,2356
+  │   ├─{AliYunDun},2360,2356
+  │   ├─{AliYunDun},2361,2356
+  │   ├─{AliYunDun},2362,2356
+  │   ├─{AliYunDun},2363,2356
+  │   ├─{AliYunDun},2364,2356
+  │   ├─{AliYunDun},2365,2356
+  │   ├─{AliYunDun},2366,2356
+  │   └─{AliYunDun},2367,2356
+  ├─AliYunDunMonito,2378,2378
+  │   ├─{AliYunDunMonito},2379,2378
+  │   ├─{AliYunDunMonito},2380,2378
+  │   ├─{AliYunDunMonito},2381,2378
+  │   ├─{AliYunDunMonito},2382,2378
+  │   ├─{AliYunDunMonito},2383,2378
+  │   ├─{AliYunDunMonito},2384,2378
+  │   ├─{AliYunDunMonito},2385,2378
+  │   ├─{AliYunDunMonito},2386,2378
+  │   ├─{AliYunDunMonito},2387,2378
+  │   ├─{AliYunDunMonito},2388,2378
+  │   ├─{AliYunDunMonito},2389,2378
+  │   ├─{AliYunDunMonito},2390,2378
+  │   ├─{AliYunDunMonito},2391,2378
+  │   ├─{AliYunDunMonito},2392,2378
+  │   ├─{AliYunDunMonito},2393,2378
+  │   ├─{AliYunDunMonito},2394,2378
+  │   ├─{AliYunDunMonito},2395,2378
+  │   ├─{AliYunDunMonito},2396,2378
+  │   ├─{AliYunDunMonito},2397,2378
+  │   ├─{AliYunDunMonito},2398,2378
+  │   ├─{AliYunDunMonito},2399,2378
+  │   ├─{AliYunDunMonito},2400,2378
+  │   ├─{AliYunDunMonito},2401,2378
+  │   ├─{AliYunDunMonito},2402,2378
+  │   ├─{AliYunDunMonito},2403,2378
+  │   ├─{AliYunDunMonito},2404,2378
+  │   ├─{AliYunDunMonito},2425,2378
+  │   └─{AliYunDunMonito},2436,2378
+  ├─AliYunDunUpdate,2304,2304
+  │   ├─{AliYunDunUpdate},2305,2304
+  │   ├─{AliYunDunUpdate},2306,2304
+  │   ├─{AliYunDunUpdate},2307,2304
+  │   ├─{AliYunDunUpdate},2311,2304
+  │   ├─{AliYunDunUpdate},2312,2304
+  │   └─{AliYunDunUpdate},2375,2304
+  ├─accounts-daemon,486,486
+  │   ├─{gdbus},569,486
+  │   └─{gmain},563,486
+  ├─agetty,523,523 -o -p -- \\u --keep-baud 115200,38400,9600 ttyS0 vt220
+  ├─agetty,532,532 -o -p -- \\u --noclear tty1 linux
+  ├─aliyun-service.,3063,3063
+  │   ├─{aliyun-service.},3064,3063
+  │   ├─{aliyun-service.},3065,3063
+  │   ├─{aliyun-service.},3066,3063
+  │   ├─{aliyun-service.},3070,3063
+  │   ├─{aliyun-service.},3071,3063
+  │   ├─{aliyun-service.},3072,3063
+  │   └─{aliyun-service.},3077,3063
+  ├─argusagent,2188,2188 -d
+  │   └─sh,2189,2188 -c /usr/local/cloudmonitor/bin/argusagent
+  │       └─argusagent,2190,2188
+  │           ├─{argusagent},2192,2188
+  │           ├─{argusagent},2213,2188
+  │           ├─{argusagent},2214,2188
+  │           ├─{argusagent},2215,2188
+  │           ├─{argusagent},2216,2188
+  │           ├─{argusagent},2217,2188
+  │           ├─{argusagent},2218,2188
+  │           ├─{argusagent},2219,2188
+  │           ├─{argusagent},2220,2188
+  │           ├─{argusagent},2224,2188
+  │           ├─{argusagent},2225,2188
+  │           ├─{argusagent},2226,2188
+  │           ├─{argusagent},2227,2188
+  │           ├─{argusagent},2228,2188
+  │           ├─{argusagent},2229,2188
+  │           ├─{argusagent},2230,2188
+  │           ├─{argusagent},2231,2188
+  │           ├─{argusagent},2238,2188
+  │           ├─{argusagent},2239,2188
+  │           ├─{argusagent},2240,2188
+  │           ├─{argusagent},2241,2188
+  │           ├─{argusagent},2242,2188
+  │           ├─{argusagent},2243,2188
+  │           ├─{argusagent},2244,2188
+  │           ├─{argusagent},2245,2188
+  │           ├─{argusagent},2246,2188
+  │           ├─{argusagent},2247,2188
+  │           ├─{argusagent},2248,2188
+  │           ├─{argusagent},2249,2188
+  │           ├─{argusagent},2250,2188
+  │           └─{argusagent},2251,2188
+  ├─atd,516,516 -f
+  ├─chronyd,586,584 -F -1
+  │   └─chronyd,594,584 -F -1
+  ├─containerd,562,562
+  │   ├─{containerd},806,562
+  │   ├─{containerd},807,562
+  │   ├─{containerd},808,562
+  │   ├─{containerd},812,562
+  │   ├─{containerd},865,562
+  │   ├─{containerd},866,562
+  │   ├─{containerd},870,562
+  │   ├─{containerd},876,562
+  │   ├─{containerd},881,562
+  │   ├─{containerd},882,562
+  │   └─{containerd},2872,562
+  ├─containerd-shim,1198,1198 -namespace moby -id a89d0a9d7b4c9499ff8815dd5e4243fa303d04e24cb0e0453ff5ec09fb09553d -address /run/containerd/containerd.sock
+  │   ├─entrypoint.sh,1219,1219 /bin/sh /entrypoint.sh
+  │   │   ├─sh,1267,1267 /entrypoint.sh
+  │   │   │   ├─node,1307,1267 -r /opt/redis-stack/share/redisinsight/api/node_modules/dotenv/config share/redisinsight/api/dist/src/main.js dotenv_config_path=/opt/redis-stack/share/redisinsight/.env
+  │   │   │   │   ├─{node},1346,1267
+  │   │   │   │   ├─{node},1347,1267
+  │   │   │   │   ├─{node},1348,1267
+  │   │   │   │   ├─{node},1349,1267
+  │   │   │   │   ├─{node},1350,1267
+  │   │   │   │   ├─{node},1362,1267
+  │   │   │   │   ├─{node},1381,1267
+  │   │   │   │   ├─{node},1382,1267
+  │   │   │   │   ├─{node},1383,1267
+  │   │   │   │   └─{node},1384,1267
+  │   │   │   └─redis-server,1308,1267                                                                                                                                                                      ...
+  │   │   │       ├─{bio_aof_fsync},1342,1267
+  │   │   │       ├─{bio_close_file},1341,1267
+  │   │   │       ├─{bio_lazy_free},1343,1267
+  │   │   │       ├─{jemalloc_bg_thd},1344,1267
+  │   │   │       ├─{redis-server},1332,1267
+  │   │   │       ├─{redis-server},1338,1267
+  │   │   │       ├─{thread-pool--0},1313,1267
+  │   │   │       ├─{thread-pool-0},1311,1267
+  │   │   │       ├─{thread-pool-0},1312,1267
+  │   │   │       ├─{thread-pool-0},1337,1267
+  │   │   │       ├─{thread-pool-rea},1333,1267
+  │   │   │       ├─{thread-pool-rea},1334,1267
+  │   │   │       └─{thread-pool-wri},1335,1267
+  │   │   └─sshd,1306,1306
+  │   ├─{containerd-shim},1199,1198
+  │   ├─{containerd-shim},1200,1198
+  │   ├─{containerd-shim},1201,1198
+  │   ├─{containerd-shim},1202,1198
+  │   ├─{containerd-shim},1203,1198
+  │   ├─{containerd-shim},1204,1198
+  │   ├─{containerd-shim},1205,1198
+  │   ├─{containerd-shim},1206,1198
+  │   ├─{containerd-shim},1207,1198
+  │   ├─{containerd-shim},1208,1198
+  │   ├─{containerd-shim},1778,1198
+  │   ├─{containerd-shim},1779,1198
+  │   └─{containerd-shim},3421,1198
+  ├─containerd-shim,3111,3111 -namespace moby -id 62fe76f13be988f94f59b8acb5624deb8ae3db94e94181cbefa4986c700baa8b -address /run/containerd/containerd.sock
+  │   ├─bash,3134,3134
+  │   ├─{containerd-shim},3113,3111
+  │   ├─{containerd-shim},3114,3111
+  │   ├─{containerd-shim},3115,3111
+  │   ├─{containerd-shim},3116,3111
+  │   ├─{containerd-shim},3117,3111
+  │   ├─{containerd-shim},3118,3111
+  │   ├─{containerd-shim},3119,3111
+  │   ├─{containerd-shim},3120,3111
+  │   ├─{containerd-shim},3121,3111
+  │   ├─{containerd-shim},3122,3111
+  │   ├─{containerd-shim},3123,3111
+  │   ├─{containerd-shim},3174,3111
+  │   └─{containerd-shim},3175,3111
+  ├─cron,497,497 -f
+  ├─dbus-daemon,498,498 --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+  ├─dockerd,883,883 -H fd:// -H tcp://0.0.0.0:2375 --containerd=/run/containerd/containerd.sock
+  │   ├─docker-proxy,1155,883 -proto tcp -host-ip 0.0.0.0 -host-port 6379 -container-ip 172.17.0.2 -container-port 6379
+  │   │   ├─{docker-proxy},1156,883
+  │   │   ├─{docker-proxy},1157,883
+  │   │   ├─{docker-proxy},1158,883
+  │   │   ├─{docker-proxy},1159,883
+  │   │   ├─{docker-proxy},1160,883
+  │   │   └─{docker-proxy},1162,883
+  │   ├─docker-proxy,1161,883 -proto tcp -host-ip :: -host-port 6379 -container-ip 172.17.0.2 -container-port 6379
+  │   │   ├─{docker-proxy},1163,883
+  │   │   ├─{docker-proxy},1164,883
+  │   │   ├─{docker-proxy},1165,883
+  │   │   ├─{docker-proxy},1166,883
+  │   │   ├─{docker-proxy},1167,883
+  │   │   └─{docker-proxy},1168,883
+  │   ├─docker-proxy,1175,883 -proto tcp -host-ip 0.0.0.0 -host-port 2222 -container-ip 172.17.0.2 -container-port 22
+  │   │   ├─{docker-proxy},1176,883
+  │   │   ├─{docker-proxy},1177,883
+  │   │   ├─{docker-proxy},1178,883
+  │   │   ├─{docker-proxy},1179,883
+  │   │   ├─{docker-proxy},1181,883
+  │   │   └─{docker-proxy},1183,883
+  │   ├─docker-proxy,1180,883 -proto tcp -host-ip :: -host-port 2222 -container-ip 172.17.0.2 -container-port 22
+  │   │   ├─{docker-proxy},1182,883
+  │   │   ├─{docker-proxy},1184,883
+  │   │   ├─{docker-proxy},1185,883
+  │   │   ├─{docker-proxy},1186,883
+  │   │   ├─{docker-proxy},1187,883
+  │   │   └─{docker-proxy},1188,883
+  │   ├─{dockerd},899,883
+  │   ├─{dockerd},900,883
+  │   ├─{dockerd},901,883
+  │   ├─{dockerd},902,883
+  │   ├─{dockerd},907,883
+  │   ├─{dockerd},908,883
+  │   ├─{dockerd},958,883
+  │   └─{dockerd},1189,883
+  ├─networkd-dispat,503,503 /usr/bin/networkd-dispatcher --run-startup-triggers
+  ├─rsyslogd,505,505 -n -iNONE
+  │   ├─{in:imklog},542,505
+  │   ├─{in:imuxsock},541,505
+  │   └─{rs:main Q:Reg},543,505
+  ├─sshd,582,582
+  │   └─sshd,3213,3213    
+  │       └─bash,3263,3263
+  │           └─pstree,3480,3480 -g -p -s -t -a
+  ├─systemd,3235,3235 --user
+  │   └─(sd-pam),3236,3235
+  ├─systemd-journal,240,240
+  ├─systemd-logind,513,513
+  ├─systemd-network,416,416
+  ├─systemd-resolve,438,438
+  └─systemd-udevd,266,266
