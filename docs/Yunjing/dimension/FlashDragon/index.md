@@ -62,7 +62,7 @@ Tags
 
 Gogs 关闭了注册功能
 
-完整的 Go pprof 信息存放在 [gogs-pprof](attachment/gogs-pprof/) 目录中
+完整的 Go pprof 信息存放在本文档库的 `attachment/gogs-pprof/` 目录中
 
 使用 `Deepseek v4 pro` 进行分析，得到
 
